@@ -20,7 +20,7 @@ So came **Kurkik**, to watch the whole road
 Kurkik Review reads Spring and FastStream source code, with no broker or build needed. It shows what each service sends and receives, and tells you in the pull request what your change adds, removes or breaks
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/kurkik/kurkik-review/master/install.sh | sh
+curl -fsSL https://kurkik.pavelon.dev/review/install.sh | sh
 ```
 
 Paid software with a 14-day trial · [Learn more](https://kurkik.pavelon.dev/review/) · [Repository](https://github.com/kurkik/kurkik-review)
@@ -30,7 +30,7 @@ Paid software with a 14-day trial · [Learn more](https://kurkik.pavelon.dev/rev
 Kurkik CLI reads running Apache Kafka, Apache Pulsar, Amazon SNS and Amazon SQS. It writes them down as AsyncAPI, finds what has drifted, and brings Kafka and Pulsar into line with a plan you approve first
 
 ```bash
-curl -fsSL https://kurkik.pavelon.dev/install.sh | sh
+curl -fsSL https://kurkik.pavelon.dev/cli/install.sh | sh
 ```
 
 Free during early access · [Learn more](https://kurkik.pavelon.dev/cli/) · [Repository](https://github.com/Pakisan/kurkik-app)
